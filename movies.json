@@ -1,0 +1,22 @@
+{
+  "movies": [
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": "7de1",
+      "title": "happ",
+      "year": 2012,
+      "genre": "poiuyt"
+    },
+    {
+      "id": "33f1",
+      "title": "incantation",
+      "genre": "horror",
+      "year": 2018
+    }
+  ]
+}
